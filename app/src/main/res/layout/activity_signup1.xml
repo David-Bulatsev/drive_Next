@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/signup1"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="342dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp">
+
+        <ImageButton
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:id="@+id/button_back1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@android:color/transparent"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvCreateAcc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_semibold"
+            android:text="@string/create_acc"
+            android:textSize="20sp"
+            android:textColor="#1A1A1A"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="75dp"
+            android:fontFamily="@font/montserrat"
+            android:text="@string/email1"
+            android:textColor="#404040"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/button_back1" />
+
+        <EditText
+            android:id="@+id/fill_email1"
+            android:autofillHints="emailAddress"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/text_bars"
+            android:layout_marginTop="4dp"
+            android:minHeight="48dp"
+            android:fontFamily="@font/montserrat"
+            android:textSize="14sp"
+            android:textColorHint="#667085"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:hint="@string/enter_email1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView6" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="@string/create_pass"
+            android:textColor="#404040"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/fill_email1" />
+
+        <EditText
+            android:id="@+id/create_pass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="password"
+            android:inputType="textPassword"
+            android:background="@drawable/text_bars"
+            android:layout_marginTop="4dp"
+            android:minHeight="48dp"
+            android:fontFamily="@font/montserrat"
+            android:textSize="14sp"
+            android:textColorHint="#667085"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:hint="@string/enter_pass1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView7" />
+
+        <ImageButton
+            android:contentDescription="@string/show_password"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:id="@+id/show_pass_create"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_show_pass"
+            android:background="@android:color/transparent"
+            app:layout_constraintBottom_toBottomOf="@+id/create_pass"
+            app:layout_constraintEnd_toEndOf="@+id/create_pass"
+            app:layout_constraintTop_toTopOf="@+id/create_pass" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="@string/repeat_pass"
+            android:textColor="#404040"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/create_pass" />
+
+        <EditText
+            android:id="@+id/repeat_pass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="password"
+            android:background="@drawable/text_bars"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/montserrat"
+            android:hint="@string/enter_pass1_1"
+            android:inputType="textPassword"
+            android:minHeight="48dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColorHint="#667085"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView8" />
+
+        <ImageButton
+            android:id="@+id/show_pass_repeat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/show_password"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:src="@drawable/ic_show_pass"
+            app:layout_constraintBottom_toBottomOf="@+id/repeat_pass"
+            app:layout_constraintEnd_toEndOf="@+id/repeat_pass"
+            app:layout_constraintTop_toTopOf="@+id/repeat_pass" />
+
+        <CheckBox
+            android:id="@+id/agree"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:buttonTint="#D0D5DD"
+            android:fontFamily="@font/montserrat_medium"
+            android:text="@string/i_agree"
+            android:textColor="#1A1A1A"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/repeat_pass" />
+
+        <android.widget.Button
+            android:id="@+id/button_next_create_acc"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/rounded_button"
+            android:text="@string/next_create_acc"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:fontFamily="@font/montserrat"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>
